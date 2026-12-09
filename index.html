@@ -6,10 +6,10 @@
 <meta name="color-scheme" content="light">
 <link rel="icon" href="data:,">
 <title>Northline Accounting — Bookkeeping &amp; Tax Help for Regular People and Small Businesses in Canada</title>
-<meta name="description" content="Friendly bookkeeping and tax help for regular people and small businesses across Canada, done online. Practice name and sample prices are placeholders to be confirmed.">
+<meta name="description" content="Online full-cycle bookkeeping and Tax preparation (T1, T2, T3) for regular people and small businesses across Canada. Practice name and sample prices are placeholders to be confirmed.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
   --paper:#fff9ea; --paper2:#fffdf4; --ink:#1b1e3a; --ink-soft:rgba(27,30,58,.78);
@@ -17,17 +17,17 @@
   --yellow:#ffd93d; --yellow-soft:#ffe98a; --orange:#ff8a3d; --orange-soft:#ffc79a;
   --lime:#9be15d; --lime-soft:#c9f29b; --purple:#8b5cf6; --purple-soft:#d3b8ff;
   --rule:rgba(36,123,255,.20); --margin:rgba(255,107,94,.55);
-  --hand:"Caveat",cursive; --sans:"Nunito",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --hand:"Patrick Hand","Segoe Print",cursive; --sans:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
   --shadow:0 18px 38px -18px rgba(27,30,58,.38);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;overflow-x:clip}
-body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--paper);font-size:16.5px;line-height:1.6;overflow-x:clip;
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--paper);font-size:16.5px;line-height:1.65;overflow-x:clip;
   background-image:radial-gradient(rgba(27,30,58,.045) 1px,transparent 1.3px);background-size:22px 22px}
 img,svg{display:block;max-width:100%}
 a{color:inherit}
 button{font-family:inherit;cursor:pointer;color:inherit}
-h1,h2,h3{font-family:var(--hand);margin:0;line-height:1.02;font-weight:700}
+h1,h2,h3{font-family:var(--hand);margin:0;line-height:1.14;font-weight:400;letter-spacing:.01em}
 p{margin:0}
 .wrap{width:min(1220px,calc(100% - 44px));margin-inline:auto}
 @media(max-width:640px){.wrap{width:calc(100% - 34px)}}
@@ -38,56 +38,56 @@ section{scroll-margin-top:96px}
   background-image:linear-gradient(90deg,transparent 0 54px,var(--margin) 54px 56px,transparent 56px),
   repeating-linear-gradient(transparent 0 31px,var(--rule) 31px 32px)}
 @media(max-width:640px){.ruled{background-image:linear-gradient(90deg,transparent 0 30px,var(--margin) 30px 32px,transparent 32px),repeating-linear-gradient(transparent 0 31px,var(--rule) 31px 32px)}}
-.tape{position:absolute;top:-14px;left:50%;transform:translateX(-50%) rotate(-2deg);width:128px;height:30px;
-  background:rgba(255,217,61,.72);border-left:2px dashed rgba(27,30,58,.18);border-right:2px dashed rgba(27,30,58,.18);border-radius:2px;z-index:3}
-.tape.blue{background:rgba(127,199,255,.72)} .tape.coral{background:rgba(255,150,135,.72)}
-.squiggle{display:block;width:190px;height:12px;margin-top:2px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:54px;padding:13px 28px;border:2.5px solid var(--ink);
-  border-radius:255px 18px 225px 18px/18px 225px 18px 255px;font-weight:900;font-size:16px;text-decoration:none;
-  box-shadow:3px 4px 0 var(--ink);transition:transform .18s,box-shadow .18s;background:#fff}
-.btn:hover{transform:translate(-1px,-2px) rotate(-.4deg);box-shadow:5px 7px 0 var(--ink)}
-.btn:active{transform:translate(2px,3px);box-shadow:1px 1px 0 var(--ink)}
+.tape{position:absolute;top:-11px;left:50%;transform:translateX(-50%) rotate(-1deg);width:96px;height:23px;
+  background:rgba(255,217,61,.55);border-left:2px dashed rgba(27,30,58,.14);border-right:2px dashed rgba(27,30,58,.14);border-radius:2px;z-index:3}
+.tape.blue{background:rgba(127,199,255,.55)} .tape.coral{background:rgba(255,150,135,.55)}
+.squiggle{display:block;width:150px;height:9px;margin-top:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:54px;padding:13px 28px;border:2px solid var(--ink);
+  border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;
+  box-shadow:2px 3px 0 var(--ink);transition:transform .15s,box-shadow .15s;background:#fff}
+.btn:hover{transform:translateY(-1px);box-shadow:3px 4px 0 var(--ink)}
+.btn:active{transform:translate(1px,2px);box-shadow:1px 1px 0 var(--ink)}
 .btn-blue{background:var(--blue);color:#fff}
 .btn-yellow{background:var(--yellow);color:var(--ink)}
 .btn-coral{background:var(--coral);color:var(--ink)}
 .btn-sm{min-height:46px;padding:9px 20px;font-size:14.5px}
-.kicker{font-family:var(--hand);font-size:27px;font-weight:700;color:#c2410c;transform:rotate(-1.2deg);display:inline-block}
+.kicker{font-family:var(--hand);font-size:21px;font-weight:400;color:#9a3412;display:inline-block;line-height:1.3;letter-spacing:.02em}
 .sec{padding:88px 0}
 @media(max-width:720px){.sec{padding:62px 0}}
 .sec-head{max-width:780px;margin-bottom:40px}
-.sec-head h2{font-size:clamp(44px,6vw,66px);margin:4px 0 10px}
-.sec-head p{color:var(--ink-soft);font-size:17.5px;font-weight:600}
+.sec-head h2{font-size:clamp(36px,4.6vw,50px);margin:4px 0 10px}
+.sec-head p{color:var(--ink-soft);font-size:17.5px;font-weight:500}
 
 /* ---------- Header ---------- */
 header{position:sticky;top:0;z-index:120;background:rgba(255,249,234,.96);backdrop-filter:blur(8px);
-  border-bottom:3px solid var(--ink);box-shadow:0 4px 0 rgba(255,217,61,.85)}
+  border-bottom:2px solid var(--ink);box-shadow:0 3px 0 rgba(255,217,61,.7)}
 .header-in{display:flex;align-items:center;gap:20px;min-height:82px;padding:10px 0;flex-wrap:nowrap}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0;flex:none;padding-left:6px}
-.brand-doodle{width:46px;height:46px;flex:none;transform:rotate(-5deg)}
+.brand-doodle{width:42px;height:42px;flex:none}
 .brand-text{min-width:0;line-height:.95}
-.brand-name{font-family:var(--hand);font-size:34px;font-weight:700;white-space:nowrap;display:block}
-.brand-note{font-size:10.5px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:#b45309;display:block;margin-top:3px;white-space:nowrap}
+.brand-name{font-family:var(--hand);font-size:29px;font-weight:400;white-space:nowrap;display:block;line-height:1.1}
+.brand-note{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#b45309;display:block;margin-top:3px;white-space:nowrap}
 nav.main{margin-left:auto;display:flex;align-items:center;gap:2px;flex-wrap:nowrap}
-nav.main a{text-decoration:none;font-weight:900;font-size:15px;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;position:relative;white-space:nowrap}
-nav.main a::after{content:"";position:absolute;left:10px;right:10px;bottom:5px;height:5px;border-radius:99px;background:var(--yellow);transform:scaleX(0) rotate(-1deg);transition:transform .2s;z-index:-1}
-nav.main a:hover::after{transform:scaleX(1) rotate(-1deg)}
-.edit-btn{flex:none;background:var(--purple);color:#fff;border:2.5px solid var(--ink);border-radius:255px 16px 225px 16px/16px 225px 16px 255px;
-  min-height:48px;padding:10px 20px;font-weight:900;font-size:15px;box-shadow:3px 3px 0 var(--ink);display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
-.edit-btn:hover{transform:rotate(-1deg)}
+nav.main a{text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;position:relative;white-space:nowrap}
+nav.main a::after{content:"";position:absolute;left:10px;right:10px;bottom:6px;height:3px;border-radius:99px;background:#eab308;transform:scaleX(0);transition:transform .2s;z-index:-1}
+nav.main a:hover::after{transform:scaleX(1)}
+.edit-btn{flex:none;background:var(--purple);color:#fff;border:2px solid var(--ink);border-radius:11px;
+  min-height:48px;padding:10px 20px;font-weight:700;font-size:15px;box-shadow:2px 3px 0 var(--ink);display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.edit-btn:hover{transform:translateY(-1px)}
 .edit-btn svg{width:17px;height:17px}
-.burger{display:none;flex:none;width:48px;height:48px;border:2.5px solid var(--ink);border-radius:14px 4px 14px 4px;background:var(--yellow);place-items:center;box-shadow:2px 3px 0 var(--ink)}
+.burger{display:none;flex:none;width:48px;height:48px;border:2px solid var(--ink);border-radius:11px;background:var(--yellow);place-items:center;box-shadow:2px 3px 0 var(--ink)}
 .burger svg{width:23px;height:23px}
 .mobile-menu{display:none;border-top:2px dashed rgba(27,30,58,.3);padding:10px 0 22px;background:var(--paper2)}
 .mobile-menu.open{display:block}
 .mobile-menu a{display:flex;justify-content:space-between;align-items:center;padding:13px 8px;min-height:50px;text-decoration:none;
-  font-family:var(--hand);font-size:30px;font-weight:700;border-bottom:2px solid var(--rule)}
-.mobile-menu a span{font-size:20px;color:var(--coral)}
+  font-family:var(--hand);font-size:24px;font-weight:400;border-bottom:1.5px solid var(--rule)}
+.mobile-menu a span{font-size:18px;color:#c2410c}
 @media(max-width:1120px){nav.main{display:none}.burger{display:grid}.edit-btn{margin-left:auto}}
 @media(max-width:560px){
   .header-in{gap:8px 10px;min-height:0;padding:12px 0;flex-wrap:wrap}
   .brand{gap:8px;padding-left:4px;flex:1 1 0;min-width:0;order:1}
-  .brand-doodle{width:34px;height:34px}
-  .brand-name{font-size:27px;white-space:nowrap;line-height:.95}
+  .brand-doodle{width:32px;height:32px}
+  .brand-name{font-size:24px;white-space:nowrap;line-height:1.05}
   .brand-note{font-size:8.5px;letter-spacing:.04em;white-space:nowrap}
   .burger{width:46px;height:46px;order:2}
   .edit-btn{order:3;flex:1 1 100%;justify-content:center;padding:9px 13px;font-size:14.5px;min-height:44px;margin-left:0}
@@ -95,32 +95,33 @@ nav.main a:hover::after{transform:scaleX(1) rotate(-1deg)}
 
 /* ---------- Hero ---------- */
 .hero{padding:54px 0 78px;position:relative}
-.hero-book{position:relative;border:3px solid var(--ink);border-radius:18px 26px 22px 14px;box-shadow:10px 14px 0 rgba(36,123,255,.28),var(--shadow);overflow:hidden}
+.hero-book{position:relative;border:2.5px solid var(--ink);border-radius:14px;box-shadow:6px 8px 0 rgba(36,123,255,.22),var(--shadow);overflow:hidden}
 .hero-book::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:3px;background:rgba(27,30,58,.16);z-index:1}
 .rings{position:absolute;left:50%;top:26px;bottom:26px;transform:translateX(-50%);display:flex;flex-direction:column;justify-content:space-between;z-index:4;pointer-events:none}
-.rings i{width:34px;height:15px;border:4px solid #94a3b8;border-radius:99px;background:transparent;box-shadow:inset 0 2px 2px rgba(255,255,255,.8)}
-.hero-grid{display:grid;grid-template-columns:1fr 1fr;position:relative;z-index:2}
-.hero-copy{padding:64px 58px 58px 86px}
-.hero-copy h1{font-size:clamp(52px,6.4vw,84px);margin:8px 0 16px}
+.rings i{width:32px;height:14px;border:3.5px solid #94a3b8;border-radius:99px;background:transparent;box-shadow:inset 0 2px 2px rgba(255,255,255,.8)}
+.hero-grid{display:grid;grid-template-columns:1.06fr .94fr;position:relative;z-index:2}
+.hero-copy{padding:60px 54px 56px 86px}
+.hero-copy .kicker{font-size:21px;color:#9a3412}
+.hero-copy h1{font-size:clamp(38px,4.7vw,57px);margin:10px 0 16px;line-height:1.16}
 .hero-copy h1 .hl{background:linear-gradient(transparent 58%,var(--yellow) 58% 94%,transparent 94%);padding:0 6px}
-.hero-copy .lede{font-size:18px;font-weight:600;color:var(--ink-soft);max-width:520px}
+.hero-copy .lede{font-size:17.5px;font-weight:500;color:var(--ink-soft);max-width:520px}
 .hero-ctas{display:flex;gap:16px;flex-wrap:wrap;margin-top:32px;align-items:center}
-.hero-note{font-family:var(--hand);font-size:25px;font-weight:700;color:#6d28d9;transform:rotate(-2deg)}
+.hero-note{font-family:var(--hand);font-size:20px;font-weight:400;color:#5b21b6}
 .hero-art{padding:48px 52px 44px 58px;display:flex;flex-direction:column;justify-content:center;gap:18px}
-.hero-art .art-card{position:relative;background:#fff;border:2.5px solid var(--ink);border-radius:8px 20px 10px 18px;padding:20px;transform:rotate(1.2deg);box-shadow:6px 8px 0 rgba(255,107,94,.45)}
+.hero-art .art-card{position:relative;background:#fff;border:2px solid var(--ink);border-radius:11px;padding:20px;box-shadow:4px 6px 0 rgba(255,107,94,.35)}
 .sticky-row{display:flex;gap:14px;flex-wrap:wrap}
-.sticky{flex:1 1 150px;padding:16px 18px 14px;border:2px solid rgba(27,30,58,.65);font-weight:900;font-size:14.5px;line-height:1.35;box-shadow:4px 6px 0 rgba(27,30,58,.18);position:relative}
+.sticky{flex:1 1 150px;padding:18px 18px 15px;border:1.5px solid rgba(27,30,58,.6);font-weight:600;font-size:14.5px;line-height:1.4;box-shadow:3px 4px 0 rgba(27,30,58,.15);position:relative;border-radius:3px}
 .sticky::before{content:"";position:absolute;top:0;left:0;right:0;height:16px;background:rgba(255,255,255,.35)}
-.sticky b{font-family:var(--hand);font-size:26px;display:block;line-height:1}
-.sticky.y{background:var(--yellow-soft);transform:rotate(-1.6deg)}
-.sticky.l{background:var(--lime-soft);transform:rotate(1.3deg)}
-.sticky.c{background:var(--coral-soft);transform:rotate(-.8deg)}
+.sticky b{font-family:var(--hand);font-size:23px;font-weight:400;display:block;line-height:1.15;margin-bottom:2px}
+.sticky.y{background:var(--yellow-soft)}
+.sticky.l{background:var(--lime-soft)}
+.sticky.c{background:var(--coral-soft)}
 .fact-strip{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 14px;margin-top:30px}
-.fact-strip span{background:#fff;border:2px solid var(--ink);border-radius:99px;padding:8px 18px;font-weight:900;font-size:14px;box-shadow:2px 3px 0 var(--ink)}
-.fact-strip span:nth-child(1){background:var(--blue-soft);transform:rotate(-1deg)}
-.fact-strip span:nth-child(2){background:var(--yellow-soft);transform:rotate(.8deg)}
-.fact-strip span:nth-child(3){background:var(--lime-soft);transform:rotate(-.6deg)}
-.fact-strip span:nth-child(4){background:var(--purple-soft);transform:rotate(1deg)}
+.fact-strip span{background:#fff;border:1.5px solid var(--ink);border-radius:99px;padding:8px 18px;font-weight:700;font-size:14px;box-shadow:2px 2px 0 var(--ink)}
+.fact-strip span:nth-child(1){background:var(--blue-soft)}
+.fact-strip span:nth-child(2){background:var(--yellow-soft)}
+.fact-strip span:nth-child(3){background:var(--lime-soft)}
+.fact-strip span:nth-child(4){background:var(--purple-soft)}
 @media(max-width:980px){
   .hero-grid{grid-template-columns:1fr}
   .hero-book::before{display:none}
@@ -140,17 +141,16 @@ nav.main a:hover::after{transform:scaleX(1) rotate(-1deg)}
 /* ---------- Services ---------- */
 .services-sec{padding-top:20px}
 .filter-tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:36px}
-.tab{border:2.5px solid var(--ink);background:#fff;border-radius:14px 14px 4px 4px;min-height:50px;padding:10px 22px;
-  font-family:var(--hand);font-size:27px;font-weight:700;line-height:1;box-shadow:2px 3px 0 var(--ink);transition:transform .15s}
-.tab:hover{transform:translateY(-3px) rotate(-.6deg)}
-.tab[aria-pressed="true"]{background:var(--ink);color:var(--yellow);transform:translateY(-3px)}
+.tab{border:2px solid var(--ink);background:#fff;border-radius:10px 10px 3px 3px;min-height:50px;padding:10px 22px;
+  font-family:var(--hand);font-size:21px;font-weight:400;line-height:1.1;box-shadow:2px 2px 0 var(--ink);transition:transform .15s}
+.tab:hover{transform:translateY(-2px)}
+.tab[aria-pressed="true"]{background:var(--ink);color:var(--yellow);transform:translateY(-2px)}
 .blocks{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 34px;align-items:start}
 .block{min-width:0;scroll-margin-top:112px}
 @media(max-width:560px){.block{scroll-margin-top:172px}}
 .item>*{min-width:0}
-.block{position:relative;border:3px solid var(--ink);border-radius:10px 22px 12px 20px;padding:40px 34px 30px 58px;box-shadow:7px 9px 0 rgba(27,30,58,.22)}
-.block:nth-child(odd){transform:rotate(-.55deg)}
-.block:nth-child(even){transform:rotate(.55deg)}
+.block{position:relative;border:2.5px solid var(--ink);border-radius:12px;padding:38px 34px 30px 58px;box-shadow:5px 7px 0 rgba(27,30,58,.18)}
+
 .block::before{content:"";position:absolute;top:0;bottom:0;left:38px;width:2.5px;background:var(--margin)}
 .block::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
   background-image:repeating-linear-gradient(transparent 0 31px,rgba(27,30,58,.13) 31px 32px)}
@@ -159,57 +159,54 @@ nav.main a:hover::after{transform:scaleX(1) rotate(-1deg)}
 .block.coral{background:var(--coral-soft)} .block.purple{background:var(--purple-soft)}
 .block.blue{background:var(--blue-soft)} .block.orange{background:var(--orange-soft)}
 .block-top{display:flex;align-items:flex-start;gap:16px}
-.block-num{flex:none;width:58px;height:58px;border:3px solid var(--ink);border-radius:50% 46% 52% 48%;background:#fff;
-  display:grid;place-items:center;font-family:var(--hand);font-size:30px;font-weight:700;transform:rotate(-5deg)}
-.block h3{font-size:clamp(40px,4.4vw,54px);letter-spacing:.01em}
-.block-desc{font-weight:700;color:rgba(27,30,58,.82);margin-top:4px;max-width:460px}
+.block-num{flex:none;width:52px;height:52px;border:2.5px solid var(--ink);border-radius:50%;background:#fff;
+  display:grid;place-items:center;font-family:var(--hand);font-size:24px;font-weight:400}
+.block h3{font-size:clamp(32px,3.6vw,42px);letter-spacing:.02em}
+.block-desc{font-weight:500;color:rgba(27,30,58,.85);margin-top:4px;max-width:460px}
 .block-meta{display:flex;flex-wrap:wrap;gap:9px;margin:18px 0 8px}
 .pill{display:inline-flex;align-items:center;gap:7px;background:#fff;border:2px solid var(--ink);border-radius:99px;
-  padding:5px 14px;font-size:12.5px;font-weight:900;letter-spacing:.04em;text-transform:uppercase}
+  padding:5px 14px;font-size:12.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
 .pill.sample{background:var(--ink);color:var(--yellow)}
 .items{list-style:none;margin:8px 0 0;padding:0}
-.item{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:start;padding:15px 2px;border-bottom:2px dashed rgba(27,30,58,.35)}
+.item{display:grid;grid-template-columns:42px 1fr auto;gap:12px;align-items:start;padding:15px 2px;border-bottom:1.5px dashed rgba(27,30,58,.32)}
 .item:last-child{border-bottom:0}
-.check{width:42px;height:42px;flex:none;border:3px solid var(--ink);background:rgba(255,255,255,.55);
-  border-radius:48% 52% 55% 45%/52% 46% 54% 48%;display:grid;place-items:center;padding:4px;transition:transform .15s,background .15s}
-.check:hover{transform:scale(1.1) rotate(-4deg)}
-.check svg{width:30px;height:30px;overflow:visible}
-.check .tick{stroke:var(--ink);stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round;
+.check{width:38px;height:38px;flex:none;border:2.5px solid var(--ink);background:rgba(255,255,255,.6);
+  border-radius:8px;display:grid;place-items:center;padding:4px;transition:background .15s}
+.check:hover{background:#fff}
+.check svg{width:27px;height:27px;overflow:visible}
+.check .tick{stroke:#166534;stroke-width:4.5;fill:none;stroke-linecap:round;stroke-linejoin:round;
   stroke-dasharray:40;stroke-dashoffset:40;transition:stroke-dashoffset .35s ease}
 .item.active .check{background:#fff}
 .item.active .check .tick{stroke-dashoffset:0}
-.item-name{font-weight:900;font-size:17px;line-height:1.35;padding-top:3px}
-.item-note{font-size:14px;font-weight:700;color:rgba(27,30,58,.72);line-height:1.4;margin-top:2px}
-.item-price{font-family:var(--hand);font-size:27px;font-weight:700;white-space:nowrap;padding-top:2px;text-align:right;line-height:1.05}
-.item-price small{display:block;font-family:var(--sans);font-size:10.5px;font-weight:900;letter-spacing:.07em;text-transform:uppercase;color:rgba(27,30,58,.65)}
+.item-name{font-weight:700;font-size:17px;line-height:1.35;padding-top:3px}
+.item-note{font-size:14px;font-weight:500;color:rgba(27,30,58,.78);line-height:1.4;margin-top:2px}
+.item-price{font-family:var(--hand);font-size:23px;font-weight:400;white-space:nowrap;padding-top:2px;text-align:right;line-height:1.05}
+.item-price small{display:block;font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:rgba(27,30,58,.65)}
 .item:not(.active) .item-name,.item:not(.active) .item-note,.item:not(.active) .item-price{opacity:.58}
-.item:not(.active) .item-name{text-decoration:line-through;text-decoration-thickness:2px;text-decoration-color:rgba(194,65,12,.75)}
-.block-foot{margin-top:16px;font-family:var(--hand);font-size:24px;font-weight:700;color:rgba(27,30,58,.8);transform:rotate(-.7deg)}
-.empty-note{grid-column:1/-1;text-align:center;font-family:var(--hand);font-size:34px;font-weight:700;padding:44px 20px;
+.block-foot{margin-top:16px;font-family:var(--hand);font-size:19px;font-weight:400;color:rgba(27,30,58,.85)}
+.empty-note{grid-column:1/-1;text-align:center;font-family:var(--hand);font-size:27px;font-weight:400;padding:44px 20px;
   border:3px dashed var(--ink);border-radius:18px;background:#fff}
 @media(max-width:980px){.blocks{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){
   .blocks{padding-inline:7px}
-  .block:nth-child(odd){transform:rotate(-.3deg)}
-  .block:nth-child(even){transform:rotate(.3deg)}
   .block{padding:36px 20px 26px 46px}
   .block::before{left:28px}
   .item{grid-template-columns:40px 1fr;gap:10px}
   .item-price{grid-column:2;text-align:left;padding-top:0;white-space:normal}
   .item-price small{display:inline;margin-left:7px}
-  .tab{font-size:24px;padding:9px 16px;min-height:46px}
+  .tab{font-size:20px;padding:9px 16px;min-height:46px}
 }
 
 
 /* ---------- Services & Prices quick-find ---------- */
 .price-sec{padding:26px 0 70px}
-.price-card{position:relative;border:3px solid var(--ink);border-radius:16px 24px 18px 12px;
-  box-shadow:9px 12px 0 rgba(255,138,61,.35),var(--shadow);overflow:hidden;padding:52px 44px 40px 78px}
-.price-card h2{font-size:clamp(46px,6vw,68px);margin:4px 0 8px}
-.price-intro{font-weight:700;color:var(--ink-soft);font-size:17.5px;max-width:760px;margin-bottom:28px}
+.price-card{position:relative;border:2.5px solid var(--ink);border-radius:14px;
+  box-shadow:6px 8px 0 rgba(255,138,61,.3),var(--shadow);overflow:hidden;padding:52px 44px 40px 78px}
+.price-card h2{font-size:clamp(38px,5vw,52px);margin:4px 0 8px}
+.price-intro{font-weight:500;color:var(--ink-soft);font-size:17.5px;max-width:760px;margin-bottom:28px}
 .price-table{width:100%;border-collapse:collapse;table-layout:fixed;position:relative;z-index:2;background:rgba(255,255,255,.72);
   border:2.5px solid var(--ink);border-radius:12px;overflow:hidden}
-.price-table caption{text-align:left;font-weight:900;font-size:14px;padding:0 0 10px;color:var(--ink-soft)}
+.price-table caption{text-align:left;font-weight:700;font-size:14px;padding:0 0 10px;color:var(--ink-soft)}
 .price-table th,.price-table td{padding:13px 16px;text-align:left;vertical-align:top;border-bottom:2px dashed rgba(27,30,58,.28)}
 .price-table thead th{background:var(--ink);color:var(--yellow);font-size:13px;letter-spacing:.06em;text-transform:uppercase;border-bottom:0}
 .price-table .col-service{width:54%}.price-table .col-price{width:24%}.price-table .col-status{width:22%}
@@ -218,36 +215,35 @@ nav.main a:hover::after{transform:scaleX(1) rotate(-1deg)}
 .price-table tr.group-row.coral td{background:var(--coral-soft)} .price-table tr.group-row.purple td{background:var(--purple-soft)}
 .price-table tr.group-row.blue td{background:var(--blue-soft)} .price-table tr.group-row.orange td{background:var(--orange-soft)}
 .group-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.group-head .g-title{font-family:var(--hand);font-size:34px;font-weight:700;line-height:1}
-.group-head .g-desc{display:block;font-weight:700;font-size:14.5px;color:rgba(27,30,58,.8);margin-top:3px;max-width:620px}
-.group-head a{flex:none;font-weight:900;font-size:14px;background:#fff;border:2px solid var(--ink);border-radius:99px;
+.group-head .g-title{font-family:var(--hand);font-size:28px;font-weight:400;line-height:1.1}
+.group-head .g-desc{display:block;font-weight:500;font-size:14.5px;color:rgba(27,30,58,.8);margin-top:3px;max-width:620px}
+.group-head a{flex:none;font-weight:700;font-size:14px;background:#fff;border:2px solid var(--ink);border-radius:99px;
   padding:7px 16px;text-decoration:none;box-shadow:2px 2px 0 var(--ink)}
-.group-head a:hover{transform:rotate(-1deg)}
-.pl-name{font-weight:900;font-size:16px;line-height:1.35;overflow-wrap:break-word}
-.pl-note{font-size:13.5px;font-weight:700;color:rgba(27,30,58,.72);line-height:1.4;margin-top:2px}
-.pl-price{font-family:var(--hand);font-size:26px;font-weight:700;line-height:1.05;white-space:nowrap}
-.pl-price small{display:block;font-family:var(--sans);font-size:10px;font-weight:900;letter-spacing:.07em;text-transform:uppercase;color:rgba(27,30,58,.65)}
-.pl-status{display:inline-block;font-size:12.5px;font-weight:900;border:2px solid var(--ink);border-radius:99px;padding:4px 12px;background:var(--lime-soft);white-space:nowrap}
+.group-head a:hover{transform:translateY(-1px)}
+.pl-name{font-weight:700;font-size:16px;line-height:1.35;overflow-wrap:break-word}
+.pl-note{font-size:13.5px;font-weight:500;color:rgba(27,30,58,.78);line-height:1.4;margin-top:2px}
+.pl-price{font-family:var(--hand);font-size:22px;font-weight:400;line-height:1.05;white-space:nowrap}
+.pl-price small{display:block;font-family:var(--sans);font-size:10px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:rgba(27,30,58,.65)}
+.pl-status{display:inline-block;font-size:12.5px;font-weight:700;border:2px solid var(--ink);border-radius:99px;padding:4px 12px;background:var(--lime-soft);white-space:nowrap}
 tr.pl-off td{opacity:.62}
-tr.pl-off .pl-name{text-decoration:line-through;text-decoration-thickness:2px;text-decoration-color:rgba(194,65,12,.8)}
 tr.pl-off .pl-status{background:#fff}
-.price-foot{margin-top:20px;font-weight:700;color:var(--ink-soft);position:relative;z-index:2}
-.price-foot a{font-weight:900}
+.price-foot{margin-top:20px;font-weight:500;color:var(--ink-soft);position:relative;z-index:2}
+.price-foot a{font-weight:700}
 .guide{margin-top:56px;position:relative;z-index:2}
-.guide h3{font-size:clamp(38px,5vw,52px);margin-bottom:6px}
-.guide>p{font-weight:700;color:var(--ink-soft);max-width:700px;margin-bottom:26px}
+.guide h3{font-size:clamp(32px,4.4vw,42px);margin-bottom:6px}
+.guide>p{font-weight:500;color:var(--ink-soft);max-width:700px;margin-bottom:26px}
 .guide-notes{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
-.guide-note{display:block;text-decoration:none;padding:34px 22px 24px;border:2.5px solid var(--ink);
-  box-shadow:5px 7px 0 rgba(27,30,58,.20);position:relative;color:var(--ink)}
-.guide-note:hover{transform:rotate(-.8deg) translateY(-3px)}
-.guide-note b{font-family:var(--hand);font-size:30px;line-height:1.05;display:block;margin-bottom:8px}
-.guide-note span{font-weight:700;font-size:15px;line-height:1.45;display:block;color:rgba(27,30,58,.85)}
-.guide-note .go{margin-top:14px;font-weight:900;font-size:14px;color:var(--ink)}
-.guide-note.y{background:var(--yellow-soft);transform:rotate(-1.2deg)}
-.guide-note.l{background:var(--lime-soft);transform:rotate(.9deg)}
-.guide-note.c{background:var(--coral-soft);transform:rotate(-.8deg)}
-.guide-note.p{background:var(--purple-soft);transform:rotate(1.1deg)}
-.block-back{display:inline-block;margin-top:10px;font-weight:900;font-size:14.5px;background:#fff;border:2px solid var(--ink);
+.guide-note{display:block;text-decoration:none;padding:30px 22px 24px;border:2px solid var(--ink);border-radius:4px;
+  box-shadow:4px 5px 0 rgba(27,30,58,.16);position:relative;color:var(--ink)}
+.guide-note:hover{transform:translateY(-2px)}
+.guide-note b{font-family:var(--hand);font-size:24px;font-weight:400;line-height:1.2;display:block;margin-bottom:8px}
+.guide-note span{font-weight:500;font-size:15px;line-height:1.45;display:block;color:rgba(27,30,58,.85)}
+.guide-note .go{margin-top:14px;font-weight:700;font-size:14px;color:var(--ink)}
+.guide-note.y{background:var(--yellow-soft)}
+.guide-note.l{background:var(--lime-soft)}
+.guide-note.c{background:var(--coral-soft)}
+.guide-note.p{background:var(--purple-soft)}
+.block-back{display:inline-block;margin-top:10px;font-weight:700;font-size:14.5px;background:#fff;border:2px solid var(--ink);
   border-radius:99px;padding:7px 16px;text-decoration:none;box-shadow:2px 2px 0 var(--ink)}
 .sticky-prices{display:none}
 @media(max-width:980px){.guide-notes{grid-template-columns:1fr 1fr}}
@@ -256,9 +252,9 @@ tr.pl-off .pl-status{background:#fff}
   .price-table th,.price-table td{padding:11px 10px}
   .price-table .col-service{width:50%}.price-table .col-price{width:27%}.price-table .col-status{width:23%}
   .pl-name{font-size:14.5px}.pl-note{font-size:12.5px}
-  .pl-price{font-size:21px;white-space:normal}
+  .pl-price{font-size:20px;white-space:normal}
   .pl-status{font-size:11px;padding:3px 8px;white-space:normal;text-align:center}
-  .group-head .g-title{font-size:29px}
+  .group-head .g-title{font-size:25px}
   .guide-notes{grid-template-columns:1fr}
 }
 @media(max-width:760px){
@@ -266,22 +262,22 @@ tr.pl-off .pl-status{background:#fff}
   .sticky-prices{display:flex;position:fixed;left:16px;right:16px;z-index:110;align-items:center;justify-content:center;gap:8px;
     bottom:calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
     min-height:56px;padding:13px 20px;background:var(--yellow);color:var(--ink);border:2.5px solid var(--ink);
-    border-radius:255px 18px 225px 18px/18px 225px 18px 255px;font-weight:900;font-size:17px;text-decoration:none;
+    border-radius:12px;font-weight:700;font-size:17px;text-decoration:none;
     box-shadow:3px 4px 0 var(--ink);transition:transform .25s,opacity .25s}
   .sticky-prices.hide{transform:translateY(120px);opacity:0;pointer-events:none}
   .toast{bottom:calc(88px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
 }
 
 /* ---------- About / pricing / faq ---------- */
-.about-page{position:relative;border:3px solid var(--ink);border-radius:16px 24px 18px 12px;box-shadow:9px 12px 0 rgba(139,92,246,.30),var(--shadow);overflow:hidden}
+.about-page{position:relative;border:2.5px solid var(--ink);border-radius:14px;box-shadow:6px 8px 0 rgba(139,92,246,.25),var(--shadow);overflow:hidden}
 .about-grid{display:grid;grid-template-columns:1.08fr .92fr;position:relative;z-index:2}
 .about-copy{padding:58px 52px 54px 86px}
-.about-copy h2{font-size:clamp(44px,5.6vw,64px);margin:4px 0 16px}
-.about-copy p{font-weight:600;color:var(--ink-soft);margin-bottom:15px;font-size:17px}
+.about-copy h2{font-size:clamp(36px,4.8vw,50px);margin:4px 0 16px}
+.about-copy p{font-weight:500;color:var(--ink-soft);margin-bottom:15px;font-size:17px}
 .about-copy p b{color:var(--ink)}
 .about-art{padding:52px 48px 48px 30px;display:flex;flex-direction:column;gap:18px;justify-content:center}
-.illus-ph{border:3px dashed rgba(27,30,58,.6);border-radius:14px;background:rgba(255,255,255,.65);padding:24px 22px 16px;text-align:center;transform:rotate(1deg)}
-.illus-ph figcaption{font-family:var(--hand);font-size:25px;font-weight:700;color:#6d28d9;margin-top:8px}
+.illus-ph{border:2px dashed rgba(27,30,58,.55);border-radius:11px;background:rgba(255,255,255,.65);padding:24px 22px 16px;text-align:center}
+.illus-ph figcaption{font-family:var(--hand);font-size:20px;font-weight:400;color:#5b21b6;margin-top:8px}
 .fact-notes{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media(max-width:980px){
   .about-grid{grid-template-columns:1fr}
@@ -294,56 +290,55 @@ tr.pl-off .pl-status{background:#fff}
   .fact-notes{grid-template-columns:1fr}
 }
 .price-notes{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
-.price-note{position:relative;padding:42px 30px 30px;border:2.5px solid var(--ink);box-shadow:6px 8px 0 rgba(27,30,58,.20)}
-.price-note h3{font-size:38px;margin-bottom:8px}
-.price-note p{font-weight:700;color:rgba(27,30,58,.82);font-size:15.5px}
-.price-note.y{background:var(--yellow-soft);transform:rotate(-1.2deg)}
-.price-note.b{background:var(--blue-soft);transform:rotate(.9deg)}
-.price-note.l{background:var(--lime-soft);transform:rotate(-.7deg)}
+.price-note{position:relative;padding:38px 30px 30px;border:2px solid var(--ink);border-radius:4px;box-shadow:4px 6px 0 rgba(27,30,58,.16)}
+.price-note h3{font-size:30px;margin-bottom:8px}
+.price-note p{font-weight:500;color:rgba(27,30,58,.86);font-size:15.5px}
+.price-note.y{background:var(--yellow-soft)}
+.price-note.b{background:var(--blue-soft)}
+.price-note.l{background:var(--lime-soft)}
 @media(max-width:900px){.price-notes{grid-template-columns:1fr;max-width:560px}}
 .faq-list{max-width:880px;display:grid;gap:16px}
-.faq{background:#fff;border:2.5px solid var(--ink);border-radius:8px 18px 10px 16px;box-shadow:4px 5px 0 rgba(27,30,58,.18);overflow:hidden}
-.faq:nth-child(odd){transform:rotate(-.35deg)} .faq:nth-child(even){transform:rotate(.35deg)}
+.faq{background:#fff;border:2px solid var(--ink);border-radius:11px;box-shadow:3px 4px 0 rgba(27,30,58,.14);overflow:hidden}
 .faq-q{width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;text-align:left;background:none;border:0;
-  padding:19px 24px;min-height:60px;font-family:var(--hand);font-size:31px;font-weight:700;line-height:1.05}
+  padding:19px 24px;min-height:60px;font-family:var(--hand);font-size:24px;font-weight:400;line-height:1.2}
 .faq-q .plus{flex:none;width:38px;height:38px;border:2.5px solid var(--ink);border-radius:50%;display:grid;place-items:center;background:var(--yellow);transition:transform .25s,background .25s}
 .faq-q .plus svg{width:17px;height:17px}
 .faq.open .plus{transform:rotate(45deg);background:var(--coral)}
-.faq-a{display:none;padding:0 24px 22px;font-weight:600;color:var(--ink-soft);max-width:760px}
+.faq-a{display:none;padding:0 24px 22px;font-weight:500;color:var(--ink-soft);max-width:760px}
 .faq.open .faq-a{display:block}
 
 /* ---------- Contact ---------- */
 .contact-grid{display:grid;grid-template-columns:.88fr 1.12fr;gap:44px;align-items:start}
 .contact-stickies{display:grid;gap:26px;padding-top:16px}
-.contact-sticky{position:relative;padding:44px 32px 30px;border:2.5px solid var(--ink);box-shadow:6px 8px 0 rgba(27,30,58,.20)}
-.contact-sticky h3{font-size:40px;margin-bottom:10px}
-.contact-sticky p{font-weight:700;color:rgba(27,30,58,.84)}
-.contact-sticky .big{font-family:var(--hand);font-size:34px;font-weight:700;line-height:1.1;word-break:break-word}
-.contact-sticky.y{background:var(--yellow-soft);transform:rotate(-1.1deg)}
-.contact-sticky.p{background:var(--purple-soft);transform:rotate(.9deg)}
-.form-page{position:relative;border:3px solid var(--ink);border-radius:14px 22px 16px 12px;box-shadow:8px 11px 0 rgba(36,123,255,.30),var(--shadow);padding:52px 44px 42px 78px;overflow:hidden}
-.form-page h3{font-size:46px;margin-bottom:6px}
-.form-page>p{font-weight:600;color:var(--ink-soft);margin-bottom:26px;max-width:560px}
+.contact-sticky{position:relative;padding:40px 32px 30px;border:2px solid var(--ink);border-radius:4px;box-shadow:4px 6px 0 rgba(27,30,58,.16)}
+.contact-sticky h3{font-size:32px;margin-bottom:10px}
+.contact-sticky p{font-weight:500;color:rgba(27,30,58,.88)}
+.contact-sticky .big{font-family:var(--hand);font-size:28px;font-weight:400;line-height:1.1;word-break:break-word}
+.contact-sticky.y{background:var(--yellow-soft)}
+.contact-sticky.p{background:var(--purple-soft)}
+.form-page{position:relative;border:2.5px solid var(--ink);border-radius:14px;box-shadow:6px 8px 0 rgba(36,123,255,.25),var(--shadow);padding:52px 44px 42px 78px;overflow:hidden}
+.form-page h3{font-size:36px;margin-bottom:6px}
+.form-page>p{font-weight:500;color:var(--ink-soft);margin-bottom:26px;max-width:560px}
 .f-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;position:relative;z-index:2}
 .field{display:grid;gap:7px}
 .field.full{grid-column:1/-1}
-.field label{font-weight:900;font-size:14.5px}
+.field label{font-weight:700;font-size:14.5px}
 .field label i{font-style:normal;color:rgba(27,30,58,.55);font-weight:700}
 .field input,.field select,.field textarea{font-family:inherit;font-size:16px;font-weight:600;color:var(--ink);background:rgba(255,255,255,.88);
-  border:2.5px solid var(--ink);border-radius:10px 4px 12px 5px;padding:13px 15px;min-height:52px;width:100%}
+  border:2px solid var(--ink);border-radius:9px;padding:13px 15px;min-height:52px;width:100%}
 .field textarea{min-height:124px;resize:vertical}
 .field.err input,.field.err select,.field.err textarea{border-color:#c2410c;background:#fff3ec}
-.f-err{display:none;font-size:13.5px;font-weight:900;color:#c2410c}
+.f-err{display:none;font-size:13.5px;font-weight:700;color:#c2410c}
 .field.err .f-err{display:block}
 .seg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.seg button{min-height:52px;border:2.5px solid var(--ink);background:#fff;border-radius:12px 5px 12px 5px;font-weight:900;font-size:15px;padding:11px}
-.seg button.on{background:var(--lime);box-shadow:2px 3px 0 var(--ink);transform:rotate(-.6deg)}
+.seg button{min-height:52px;border:2px solid var(--ink);background:#fff;border-radius:9px;font-weight:700;font-size:15px;padding:11px}
+.seg button.on{background:var(--lime);box-shadow:2px 3px 0 var(--ink)}
 .form-page .btn{width:100%;margin-top:26px;position:relative;z-index:2}
-.form-fine{font-size:13.5px;font-weight:700;color:rgba(27,30,58,.62);text-align:center;margin-top:15px;position:relative;z-index:2}
+.form-fine{font-size:13.5px;font-weight:500;color:rgba(27,30,58,.62);text-align:center;margin-top:15px;position:relative;z-index:2}
 .success{display:none;position:relative;z-index:2}
 .success.show{display:block}
-.success h3{font-size:46px}
-.success p{font-weight:700;color:var(--ink-soft);margin:8px 0 14px}
+.success h3{font-size:36px}
+.success p{font-weight:500;color:var(--ink-soft);margin:8px 0 14px}
 .success textarea{width:100%;min-height:170px;font-family:inherit;font-size:15px;font-weight:600;color:var(--ink);
   background:#fff;border:2.5px dashed var(--ink);border-radius:12px;padding:16px;resize:vertical}
 .success .row{display:flex;gap:14px;flex-wrap:wrap;margin-top:18px}
@@ -354,16 +349,16 @@ tr.pl-off .pl-status{background:#fff}
 /* ---------- Footer ---------- */
 footer{background:var(--ink);color:var(--paper);border-top:5px solid var(--yellow);margin-top:20px}
 .foot-grid{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:44px;padding:60px 0 40px}
-.foot-brand{font-family:var(--hand);font-size:42px;font-weight:700;line-height:1}
-.foot-grid p{color:rgba(255,249,234,.78);font-weight:600;font-size:15px;margin-top:14px;max-width:380px}
-.foot-grid h4{font-family:var(--hand);font-size:30px;margin:0 0 12px;color:var(--yellow)}
+.foot-brand{font-family:var(--hand);font-size:34px;font-weight:400;line-height:1.1}
+.foot-grid p{color:rgba(255,249,234,.82);font-weight:500;font-size:15px;margin-top:14px;max-width:380px}
+.foot-grid h4{font-family:var(--hand);font-size:24px;font-weight:400;margin:0 0 12px;color:var(--yellow)}
 .foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
-.foot-grid ul a{color:rgba(255,249,234,.88);text-decoration:none;font-weight:700;font-size:15px;display:inline-flex;align-items:center;min-height:38px;padding:4px 0}
-.foot-grid ul a:hover{color:var(--yellow);text-decoration:underline wavy var(--coral) 2px;text-underline-offset:4px}
-.foot-line{color:rgba(255,249,234,.88);font-weight:700;font-size:15px;padding:6px 0;word-break:break-word}
-.foot-note{border-top:2px dashed rgba(255,249,234,.35);padding:18px 0 2px;font-size:13.5px;font-weight:600;color:rgba(255,249,234,.68)}
+.foot-grid ul a{color:rgba(255,249,234,.9);text-decoration:none;font-weight:600;font-size:15px;display:inline-flex;align-items:center;min-height:38px;padding:4px 0}
+.foot-grid ul a:hover{color:var(--yellow);text-decoration:underline;text-underline-offset:4px}
+.foot-line{color:rgba(255,249,234,.9);font-weight:600;font-size:15px;padding:6px 0;word-break:break-word}
+.foot-note{border-top:1.5px dashed rgba(255,249,234,.35);padding:18px 0 2px;font-size:13.5px;font-weight:500;color:rgba(255,249,234,.68)}
 .foot-bar{display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:12px;padding:14px 0 24px;
-  font-size:13px;font-weight:700;color:rgba(255,249,234,.75);white-space:nowrap}
+  font-size:13px;font-weight:600;color:rgba(255,249,234,.75);white-space:nowrap}
 .foot-bar .who{overflow:hidden;text-overflow:ellipsis;min-width:0}
 .foot-bar a{color:rgba(255,249,234,.88);text-decoration:none;padding:8px 2px}
 .foot-bar .links{display:flex;gap:16px;flex:none}
@@ -375,43 +370,43 @@ footer{background:var(--ink);color:var(--paper);border-top:5px solid var(--yello
 .editor.open{display:block}
 .editor-panel{position:absolute;inset:0;overflow-y:auto;-webkit-overflow-scrolling:touch;
   padding:26px 18px calc(44px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
-.editor-card{max-width:940px;margin:0 auto;position:relative;border:3px solid var(--ink);border-radius:16px 24px 18px 12px;
-  box-shadow:10px 14px 0 rgba(139,92,246,.45);padding:52px 44px 44px 78px}
-.editor-card h2{font-size:54px}
-.editor-card .sub{font-weight:700;color:var(--ink-soft);max-width:640px;margin:6px 0 8px}
+.editor-card{max-width:940px;margin:0 auto;position:relative;border:2.5px solid var(--ink);border-radius:14px;
+  box-shadow:7px 10px 0 rgba(139,92,246,.35);padding:52px 44px 44px 78px}
+.editor-card h2{font-size:42px}
+.editor-card .sub{font-weight:500;color:var(--ink-soft);max-width:640px;margin:6px 0 8px}
 .save-state{display:inline-flex;align-items:center;gap:8px;background:var(--lime-soft);border:2px solid var(--ink);border-radius:99px;
-  padding:6px 16px;font-weight:900;font-size:13.5px;margin:12px 0 26px}
+  padding:6px 16px;font-weight:700;font-size:13.5px;margin:12px 0 26px}
 .editor-close{position:absolute;top:20px;right:20px;width:50px;height:50px;border:2.5px solid var(--ink);border-radius:50%;
   background:var(--coral);font-size:22px;font-weight:900;box-shadow:2px 3px 0 var(--ink);z-index:5}
-.ed-sec{position:relative;z-index:2;border:2.5px solid var(--ink);border-radius:12px 20px 14px 18px;background:rgba(255,255,255,.82);
+.ed-sec{position:relative;z-index:2;border:2px solid var(--ink);border-radius:12px;background:rgba(255,255,255,.82);
   padding:26px 26px 22px;margin-bottom:26px}
-.ed-sec>h3{font-size:38px;margin-bottom:4px}
-.ed-sec>.hint{font-weight:700;color:var(--ink-soft);font-size:14.5px;margin-bottom:18px}
+.ed-sec>h3{font-size:30px;margin-bottom:4px}
+.ed-sec>.hint{font-weight:500;color:var(--ink-soft);font-size:14.5px;margin-bottom:18px}
 .ed-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .ed-field{display:grid;gap:6px}
 .ed-field.full{grid-column:1/-1}
-.ed-field label{font-weight:900;font-size:13.5px}
+.ed-field label{font-weight:700;font-size:13.5px}
 .ed-field input,.ed-field textarea,.ed-field select{font-family:inherit;font-size:16px;font-weight:600;color:var(--ink);
-  background:#fff;border:2.5px solid var(--ink);border-radius:10px 4px 12px 5px;padding:11px 13px;min-height:50px;width:100%}
+  background:#fff;border:2px solid var(--ink);border-radius:9px;padding:11px 13px;min-height:50px;width:100%}
 .ed-field textarea{min-height:84px;resize:vertical}
 .ed-block{border-top:3px dashed rgba(27,30,58,.35);padding-top:22px;margin-top:22px}
 .ed-block:first-of-type{border-top:0;padding-top:0;margin-top:0}
 .ed-block-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
-.ed-block-head .tag{font-family:var(--hand);font-size:30px;font-weight:700;background:var(--yellow);border:2px solid var(--ink);
-  border-radius:99px;padding:2px 18px;transform:rotate(-1.5deg)}
-.mini-btn{border:2.5px solid var(--ink);background:#fff;border-radius:99px;min-height:42px;padding:8px 16px;font-weight:900;font-size:13.5px;box-shadow:2px 2px 0 var(--ink)}
-.mini-btn:hover{transform:rotate(-1deg)}
+.ed-block-head .tag{font-family:var(--hand);font-size:23px;font-weight:400;background:var(--yellow);border:2px solid var(--ink);
+  border-radius:99px;padding:2px 18px}
+.mini-btn{border:2px solid var(--ink);background:#fff;border-radius:99px;min-height:42px;padding:8px 16px;font-weight:700;font-size:13.5px;box-shadow:2px 2px 0 var(--ink)}
+.mini-btn:hover{transform:translateY(-1px)}
 .mini-btn.danger{background:var(--coral-soft)}
 .mini-btn.add{background:var(--lime)}
 .ed-item{display:grid;grid-template-columns:1fr 1fr 118px 118px auto;gap:12px;align-items:end;
   background:var(--paper);border:2px dashed rgba(27,30,58,.45);border-radius:12px;padding:16px;margin-bottom:14px}
 .ed-item .tools{display:flex;flex-direction:column;gap:8px}
 .ed-item .tools .mini-btn{min-height:38px;padding:6px 12px;font-size:12.5px;white-space:nowrap}
-.tick-toggle{display:inline-flex;align-items:center;gap:9px;font-weight:900;font-size:14px;background:#fff;border:2.5px solid var(--ink);
+.tick-toggle{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:14px;background:#fff;border:2.5px solid var(--ink);
   border-radius:99px;padding:8px 16px 8px 9px;min-height:44px}
-.tick-toggle .box{width:28px;height:28px;border:2.5px solid var(--ink);border-radius:46% 54% 52% 48%;display:grid;place-items:center;background:rgba(255,255,255,.6)}
+.tick-toggle .box{width:28px;height:28px;border:2.5px solid var(--ink);border-radius:7px;display:grid;place-items:center;background:rgba(255,255,255,.6)}
 .tick-toggle .box svg{width:20px;height:20px}
-.tick-toggle .box .tick{stroke:var(--ink);stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:40;stroke-dashoffset:40;transition:stroke-dashoffset .3s}
+.tick-toggle .box .tick{stroke:#166534;stroke-width:4.5;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:40;stroke-dashoffset:40;transition:stroke-dashoffset .3s}
 .tick-toggle[aria-pressed="true"]{background:var(--lime-soft)}
 .tick-toggle[aria-pressed="true"] .box{background:#fff}
 .tick-toggle[aria-pressed="true"] .box .tick{stroke-dashoffset:0}
@@ -420,7 +415,7 @@ footer{background:var(--ink);color:var(--paper);border-top:5px solid var(--yello
 .import-box.show{display:block}
 .import-box textarea{width:100%;min-height:120px;font-family:ui-monospace,Menlo,monospace;font-size:13px;color:var(--ink);
   background:#fff;border:2.5px dashed var(--ink);border-radius:12px;padding:14px}
-.ed-feedback{font-weight:900;font-size:15px;margin-top:16px;min-height:24px;color:#166534}
+.ed-feedback{font-weight:700;font-size:15px;margin-top:16px;min-height:24px;color:#166534}
 .ed-feedback.bad{color:#c2410c}
 @media(max-width:820px){
   .editor-card{padding:48px 22px 38px 48px}
@@ -428,9 +423,9 @@ footer{background:var(--ink);color:var(--paper);border-top:5px solid var(--yello
   .ed-item{grid-template-columns:1fr 1fr}
   .ed-item .tools{grid-column:1/-1;flex-direction:row;flex-wrap:wrap}
 }
-@media(max-width:480px){.ed-item{grid-template-columns:1fr}.editor-card h2{font-size:44px}}
+@media(max-width:480px){.ed-item{grid-template-columns:1fr}.editor-card h2{font-size:36px}}
 .toast{position:fixed;left:50%;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translate(-50%,90px);
-  z-index:400;background:var(--ink);color:var(--yellow);font-family:var(--hand);font-size:28px;font-weight:700;
+  z-index:400;background:var(--ink);color:var(--yellow);font-family:var(--hand);font-size:22px;font-weight:400;
   padding:10px 28px;border:2.5px solid var(--ink);border-radius:99px;box-shadow:4px 5px 0 rgba(27,30,58,.35);
   transition:transform .3s;pointer-events:none;max-width:calc(100% - 32px);text-align:center}
 .toast.show{transform:translate(-50%,0)}
@@ -479,13 +474,13 @@ footer{background:var(--ink);color:var(--paper);border-top:5px solid var(--yello
         <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
         <div class="hero-grid">
           <div class="hero-copy">
-            <span class="kicker">bookkeeping &amp; tax help — done online, anywhere in Canada</span>
-            <h1 id="heroHeadline">Bookkeeping and tax help, made <span class="hl">simple</span>.</h1>
+            <span class="kicker">Online full-cycle bookkeeping and Tax preparation (T1, T2, T3)</span>
+            <h1 id="heroHeadline">Keeping your books and taxes <span class="hl">tidy with no debts</span>, one page at a time.</h1>
             <p class="lede" id="heroText">For regular people and small business owners across Canada. We keep your books in order and help with your taxes — all online, in plain words, with no office visit needed.</p>
             <div class="hero-ctas">
               <a class="btn btn-blue" href="#services-prices">See services &amp; prices ↓</a>
               <a class="btn btn-yellow" href="#contact">Ask a question</a>
-              <span class="hero-note">sample prices just below!</span>
+              <span class="hero-note">Sample prices are listed below.</span>
             </div>
           </div>
           <div class="hero-art">
@@ -501,7 +496,7 @@ footer{background:var(--ink);color:var(--paper);border-top:5px solid var(--yello
                 <path d="M345 205 Q385 196 420 204" fill="none" stroke="#ff8a3d" stroke-width="5" stroke-linecap="round"/>
                 <path d="M292 248 l12 13 24-28" fill="none" stroke="#3f9e2c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
                 <path d="M345 257 Q385 248 420 256" fill="none" stroke="#ff6b5e" stroke-width="5" stroke-linecap="round"/>
-                <g transform="rotate(-8 120 290)">
+                <g transform="rotate(-3 120 290)">
                   <rect x="62" y="222" width="116" height="132" rx="14" fill="#ffd93d" stroke="#1b1e3a" stroke-width="4"/>
                   <rect x="78" y="238" width="84" height="34" rx="6" fill="#fff" stroke="#1b1e3a" stroke-width="3.5"/>
                   <path d="M92 262 Q118 248 148 260" fill="none" stroke="#247bff" stroke-width="4" stroke-linecap="round"/>
@@ -512,16 +507,13 @@ footer{background:var(--ink);color:var(--paper);border-top:5px solid var(--yello
                   <circle cx="120" cy="324" r="8" fill="#bfe0ff" stroke="#1b1e3a" stroke-width="3"/>
                   <circle cx="150" cy="324" r="8" fill="#fff" stroke="#1b1e3a" stroke-width="3"/>
                 </g>
-                <g transform="rotate(24 420 300)">
+                <g transform="rotate(12 420 300)">
                   <rect x="402" y="212" width="30" height="128" rx="5" fill="#ff8a3d" stroke="#1b1e3a" stroke-width="4"/>
                   <path d="M402 340 L417 374 L432 340 Z" fill="#ffe3c2" stroke="#1b1e3a" stroke-width="4" stroke-linejoin="round"/>
                   <path d="M411 360 L417 374 L423 360 Z" fill="#1b1e3a"/>
                   <rect x="402" y="212" width="30" height="20" fill="#ffb3a3" stroke="#1b1e3a" stroke-width="4"/>
                 </g>
-                <path d="M52 44 l5 14 14 5 -14 5 -5 14 -5 -14 -14 -5 14 -5 Z" fill="#ffd93d" stroke="#1b1e3a" stroke-width="3" stroke-linejoin="round"/>
-                <path d="M462 34 l4 11 11 4 -11 4 -4 11 -4 -11 -11 -4 11 -4 Z" fill="#ff6b5e" stroke="#1b1e3a" stroke-width="3" stroke-linejoin="round"/>
-                <path d="M36 168 q14 -16 28 0 q14 16 28 0" fill="none" stroke="#8b5cf6" stroke-width="4" stroke-linecap="round"/>
-              </svg>
+                              </svg>
             </div>
             <div class="sticky-row">
               <div class="sticky y"><b>~15 years</b>of accounting experience</div>
@@ -532,7 +524,7 @@ footer{background:var(--ink);color:var(--paper);border-top:5px solid var(--yello
         </div>
       </div>
       <div class="fact-strip" aria-label="At a glance">
-        <span>Bookkeeping — money in, money out</span><span>Tax help for people &amp; businesses</span>
+        <span>Bookkeeping — money in, money out</span><span>Tax preparation — T1, T2 &amp; T3</span>
         <span>GST/HST help</span><span>Extra help when you need it</span>
       </div>
     </div>
@@ -543,9 +535,9 @@ footer{background:var(--ink);color:var(--paper);border-top:5px solid var(--yello
     <div class="wrap">
       <div class="price-card ruled">
         <span class="tape" aria-hidden="true"></span>
-        <span class="kicker">find it fast ✎</span>
+        <span class="kicker">Find it fast</span>
         <h2>Services &amp; Prices</h2>
-        <svg class="squiggle" viewBox="0 0 190 12" aria-hidden="true"><path d="M3 8 Q26 2 48 7 T96 7 T144 7 T187 6" fill="none" stroke="#ff8a3d" stroke-width="4.5" stroke-linecap="round"/></svg>
+        <svg class="squiggle" viewBox="0 0 150 9" aria-hidden="true"><path d="M2 3H148M2 8H112" stroke="#c2410c" stroke-width="2.4" stroke-linecap="round"/></svg>
         <p class="price-intro">Everything in one place — find the help you need and see the price range right beside it. The prices are <b>samples in Canadian dollars (CAD)</b> for now. Your real price is agreed with you first, after a short chat. No surprises.</p>
         <div id="priceList"></div>
         <p class="price-foot">Want the details? <a href="#services">See the four notebook pages below ↓</a> — they show the same services and sample prices, with a little more explanation.</p>
@@ -562,9 +554,9 @@ footer{background:var(--ink);color:var(--paper);border-top:5px solid var(--yello
   <section class="sec services-sec" id="services">
     <div class="wrap">
       <div class="sec-head">
-        <span class="kicker">the details ✎</span>
+        <span class="kicker">The details</span>
         <h2>The four notebook pages, in detail</h2>
-        <svg class="squiggle" viewBox="0 0 190 12" aria-hidden="true"><path d="M3 8 Q26 2 48 7 T96 7 T144 7 T187 6" fill="none" stroke="#ff6b5e" stroke-width="4.5" stroke-linecap="round"/></svg>
+        <svg class="squiggle" viewBox="0 0 150 9" aria-hidden="true"><path d="M2 3H148M2 8H112" stroke="#c2410c" stroke-width="2.4" stroke-linecap="round"/></svg>
         <p>The same services and prices as the list above, grouped from simple jobs to bigger ones. A <b>tick ✓ means the service is offered</b>; no tick means it is not offered right now. Prices are <b>samples in Canadian dollars (CAD)</b> — your real price is agreed with you first, after a short chat.</p>
       </div>
       <div class="filter-tabs" id="filterTabs" role="group" aria-label="Filter service lists"></div>
@@ -579,7 +571,7 @@ footer{background:var(--ink);color:var(--paper);border-top:5px solid var(--yello
         <span class="tape coral" aria-hidden="true"></span>
         <div class="about-grid">
           <div class="about-copy">
-            <span class="kicker">about the owner</span>
+            <span class="kicker">About the owner</span>
             <h2>A real person, with lots of experience</h2>
             <p>This is a <b>small, independent Canadian accounting practice</b> that helps regular people and small businesses with their books and taxes — all online, and now growing to help people across Canada.</p>
             <p>The owner has <b>around 15 years of accounting experience</b> and currently works as a <b>Finance Controller</b> (the person in charge of a company’s money records), while already helping <b>existing private clients</b>. Approaching retirement, the practice is growing slowly and carefully — taking on new people and small businesses who want their records kept in order and things explained clearly.</p>
@@ -597,7 +589,7 @@ footer{background:var(--ink);color:var(--paper);border-top:5px solid var(--yello
                 <circle cx="112" cy="66" r="6" fill="#fff9ea" stroke="#1b1e3a" stroke-width="3"/>
                 <circle cx="112" cy="120" r="6" fill="#fff9ea" stroke="#1b1e3a" stroke-width="3"/>
                 <circle cx="112" cy="174" r="6" fill="#fff9ea" stroke="#1b1e3a" stroke-width="3"/>
-                <g transform="rotate(-9 66 176)">
+                <g transform="rotate(-4 66 176)">
                   <rect x="30" y="124" width="72" height="96" rx="10" fill="#9be15d" stroke="#1b1e3a" stroke-width="4"/>
                   <rect x="42" y="136" width="48" height="24" rx="5" fill="#fff" stroke="#1b1e3a" stroke-width="3"/>
                   <circle cx="50" cy="178" r="6" fill="#fff" stroke="#1b1e3a" stroke-width="2.5"/>
@@ -605,12 +597,11 @@ footer{background:var(--ink);color:var(--paper);border-top:5px solid var(--yello
                   <circle cx="50" cy="200" r="6" fill="#ff6b5e" stroke="#1b1e3a" stroke-width="2.5"/>
                   <circle cx="72" cy="200" r="6" fill="#fff" stroke="#1b1e3a" stroke-width="2.5"/>
                 </g>
-                <g transform="rotate(18 352 160)">
+                <g transform="rotate(10 352 160)">
                   <rect x="338" y="88" width="24" height="108" rx="4" fill="#8b5cf6" stroke="#1b1e3a" stroke-width="4"/>
                   <path d="M338 196 L350 226 L362 196 Z" fill="#ffe3c2" stroke="#1b1e3a" stroke-width="4" stroke-linejoin="round"/>
                   <path d="M345 213 L350 226 L355 213 Z" fill="#1b1e3a"/>
                 </g>
-                <path d="M330 52 q10 -14 24 -6 q16 -10 26 4 q14 2 12 16 q-2 14 -20 14 h-30 q-16 -2 -16 -15 q0 -10 4 -13Z" fill="#bfe0ff" stroke="#1b1e3a" stroke-width="3.5"/>
               </svg>
               <figcaption>drawing placeholder — the owner’s own artwork can go here</figcaption>
             </figure>
@@ -628,9 +619,9 @@ footer{background:var(--ink);color:var(--paper);border-top:5px solid var(--yello
   <section class="sec" id="pricing" style="padding-top:10px">
     <div class="wrap">
       <div class="sec-head">
-        <span class="kicker">about the prices $</span>
+        <span class="kicker">About the prices</span>
         <h2>About the sample prices</h2>
-        <svg class="squiggle" viewBox="0 0 190 12" aria-hidden="true"><path d="M3 8 Q26 2 48 7 T96 7 T144 7 T187 6" fill="none" stroke="#247bff" stroke-width="4.5" stroke-linecap="round"/></svg>
+        <svg class="squiggle" viewBox="0 0 150 9" aria-hidden="true"><path d="M2 3H148M2 8H112" stroke="#c2410c" stroke-width="2.4" stroke-linecap="round"/></svg>
       </div>
       <div class="price-notes">
         <div class="price-note y"><span class="tape" aria-hidden="true"></span>
@@ -643,7 +634,7 @@ footer{background:var(--ink);color:var(--paper);border-top:5px solid var(--yello
         </div>
         <div class="price-note l"><span class="tape coral" aria-hidden="true"></span>
           <h3>We check what you need first</h3>
-          <p>Personal tax (called a T1) is proposed for now, still to be confirmed. Business tax (called a T2) is offered where it applies. GST/HST help depends on what we agree together first.</p>
+          <p>Personal tax (T1), business tax (T2) and trust tax (T3 — tax returns for trusts) are all offered. GST/HST help is subject to confirmed scope — what is included is agreed with you first.</p>
         </div>
       </div>
     </div>
@@ -653,9 +644,9 @@ footer{background:var(--ink);color:var(--paper);border-top:5px solid var(--yello
   <section class="sec" id="faq" style="padding-top:10px">
     <div class="wrap">
       <div class="sec-head">
-        <span class="kicker">common questions ?</span>
+        <span class="kicker">Common questions</span>
         <h2>Questions people ask</h2>
-        <svg class="squiggle" viewBox="0 0 190 12" aria-hidden="true"><path d="M3 8 Q26 2 48 7 T96 7 T144 7 T187 6" fill="none" stroke="#8b5cf6" stroke-width="4.5" stroke-linecap="round"/></svg>
+        <svg class="squiggle" viewBox="0 0 150 9" aria-hidden="true"><path d="M2 3H148M2 8H112" stroke="#c2410c" stroke-width="2.4" stroke-linecap="round"/></svg>
       </div>
       <div class="faq-list" id="faqList"></div>
     </div>
@@ -665,7 +656,7 @@ footer{background:var(--ink);color:var(--paper);border-top:5px solid var(--yello
   <section class="sec" id="contact" style="padding-top:10px">
     <div class="wrap">
       <div class="sec-head">
-        <span class="kicker">get in touch →</span>
+        <span class="kicker">Get in touch</span>
         <h2>Ask a question</h2>
         <p>Tell us a little about what you need. The contact details are still to be confirmed, so this form makes a summary you can copy — it does not send anything yet.</p>
       </div>
@@ -762,7 +753,7 @@ footer{background:var(--ink);color:var(--paper);border-top:5px solid var(--yello
         <div class="foot-line">Done online, anywhere in Canada</div>
       </div>
     </div>
-    <div class="foot-note">Website concept — the practice name and sample prices are placeholders, to be confirmed by the owner. Personal tax (T1) is proposed for now, still to be confirmed; business tax (T2) is offered where it applies; GST/HST help depends on what is agreed first.</div>
+    <div class="foot-note">Website concept — the practice name and sample prices are placeholders, to be confirmed by the owner. Tax preparation covers T1, T2 and T3; GST/HST help is subject to confirmed scope.</div>
     <div class="foot-bar">
       <span class="who">© <span id="year"></span> <span id="footBarName">Northline Accounting</span>*</span>
       <span class="links"><a href="#services-prices">Prices</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></span>
@@ -778,7 +769,7 @@ footer{background:var(--ink);color:var(--paper);border-top:5px solid var(--yello
   <div class="editor-panel" id="editorPanel">
     <div class="editor-card ruled">
       <button class="editor-close" id="closeEditor" type="button" aria-label="Close editor">✕</button>
-      <span class="kicker">owner editing ✎</span>
+      <span class="kicker">Owner editing</span>
       <h2 id="editorTitle">Edit notebook</h2>
       <p class="sub">Change anything below and the website updates right away — both the price list at the top and the notebook pages. Your changes are saved in this browser and stay after a reload. Use Export to keep a backup file, and Import to bring one back.</p>
       <span class="save-state" id="saveState">✓ Saved in this browser</span>
@@ -793,8 +784,8 @@ footer{background:var(--ink);color:var(--paper);border-top:5px solid var(--yello
           <button class="btn btn-blue btn-sm" type="button" id="doneBtn">Done — view site</button>
         </div>
         <div class="import-box" id="importBox">
-          <label for="importFile" style="font-weight:900;font-size:14px;display:block;margin-bottom:8px">Choose a backup file, or paste JSON below</label>
-          <input id="importFile" type="file" accept="application/json,.json" style="margin-bottom:12px;font-family:inherit;font-weight:700">
+          <label for="importFile" style="font-weight:700;font-size:14px;display:block;margin-bottom:8px">Choose a backup file, or paste JSON below</label>
+          <input id="importFile" type="file" accept="application/json,.json" style="margin-bottom:12px;font-family:inherit;font-weight:600">
           <textarea id="importText" placeholder="Paste exported JSON here…"></textarea>
           <div class="ed-actions">
             <button class="btn btn-blue btn-sm" type="button" id="importApply">Apply import</button>
@@ -818,7 +809,8 @@ function esc(s){ return String(s == null ? "" : s).replace(/&/g,"&amp;").replace
 function sampleState(){
   return {
     practiceName: "Northline Accounting",
-    heroHeadline: "Bookkeeping and tax help, made simple.",
+    heroHeadline: "Keeping your books and taxes tidy with no debts, one page at a time.",
+    taxT3Added: true,
     heroText: "For regular people and small business owners across Canada. We keep your books in order and help with your taxes — all online, in plain words, with no office visit needed.",
     contactEmail: "To be confirmed",
     blocks: [
@@ -831,18 +823,19 @@ function sampleState(){
           { id: uid(), name: "Monthly record tidy-up", note: "A regular tidy-up so nothing piles up.", min: 120, max: 250, active: false }
         ]},
       { id: uid(), title: "STANDARD", colour: "yellow",
-        desc: "Regular help each month, plus personal tax for regular people and small businesses.",
+        desc: "Regular monthly help, plus personal tax (T1) for individuals and small business owners.",
         items: [
           { id: uid(), name: "Regular monthly bookkeeping", note: "Your books kept up to date, every month.", min: 300, max: 600, active: true },
-          { id: uid(), name: "Personal Tax Preparation", note: "Your personal tax return (called a T1). Proposed for now — still to be confirmed.", min: 150, max: 350, active: true },
+          { id: uid(), name: "Personal Tax Preparation (T1)", note: "Your personal tax return (called a T1) — for individuals.", min: 150, max: 350, active: true },
           { id: uid(), name: "Bills to pay & money owed to you", note: "Keeping track of both, so nothing is missed. (Also called accounts payable and receivable.)", min: 200, max: 400, active: true },
-          { id: uid(), name: "Monthly financial reporting", note: "A simple monthly summary of how things are going, where it applies.", min: 200, max: 450, active: false }
+          { id: uid(), name: "Monthly financial reporting", note: "A simple monthly summary of how things are going.", min: 200, max: 450, active: false }
         ]},
       { id: uid(), title: "ADVANCED", colour: "coral",
-        desc: "Business tax and GST/HST (the sales tax) — for when things get a bit bigger.",
+        desc: "Business tax (T2), trust tax (T3) and GST/HST — for when things get a bit bigger.",
         items: [
-          { id: uid(), name: "Business Tax Preparation", note: "Your business tax return (called a T2), where it applies.", min: 600, max: 1500, active: true },
-          { id: uid(), name: "GST/HST Support", note: "Help with GST/HST, the sales tax. What is included is agreed with you first.", min: 250, max: 600, active: true },
+          { id: uid(), name: "Business Tax Preparation (T2)", note: "Your business tax return (called a T2) — for incorporated businesses.", min: 600, max: 1500, active: true },
+          { id: uid(), name: "Trust Tax Preparation (T3)", note: "Tax returns for trusts (called a T3).", min: 450, max: 1100, active: true },
+          { id: uid(), name: "GST/HST Support", note: "Help with GST/HST, the sales tax — subject to confirmed scope, agreed with you first.", min: 250, max: 600, active: true },
           { id: uid(), name: "Year-end record preparation", note: "Getting your books ready before tax time.", min: 400, max: 900, active: true },
           { id: uid(), name: "Financial reporting & review", note: "Your numbers explained in plain words.", min: 350, max: 800, active: false }
         ]},
@@ -862,7 +855,8 @@ function sampleState(){
 /* If a saved notebook still has the old default wording, swap in the plain wording.
    Anything the owner typed themselves is left untouched. */
 var OLD_WORDING = {
-  "Keeping your books tidy, one page at a time.": "Bookkeeping and tax help, made simple.",
+  "Keeping your books tidy, one page at a time.": "Keeping your books and taxes tidy with no debts, one page at a time.",
+  "Bookkeeping and tax help, made simple.": "Keeping your books and taxes tidy with no debts, one page at a time.",
   "An independent Canadian accounting consultancy offering remote bookkeeping and tax preparation for individuals and small businesses — expanding to serve clients across Canada, with organised records and clear, personal communication.":
     "For regular people and small business owners across Canada. We keep your books in order and help with your taxes — all online, in plain words, with no office visit needed.",
   "Everyday bookkeeping basics — the small, regular jobs that keep records neat.": "Small, everyday jobs — keeping your records neat and up to date.",
@@ -870,15 +864,23 @@ var OLD_WORDING = {
   "Paperwork sorted into a clear system.": "Sorting your paperwork so it is easy to find.",
   "Accounts checked against statements.": "Checking your records match your bank statements.",
   "A regular once-over so nothing piles up.": "A regular tidy-up so nothing piles up.",
-  "Regular bookkeeping and personal tax support for individuals and small businesses.": "Regular help each month, plus personal tax for regular people and small businesses.",
+  "Regular bookkeeping and personal tax support for individuals and small businesses.": "Regular monthly help, plus personal tax (T1) for individuals and small business owners.",
+  "Regular help each month, plus personal tax for regular people and small businesses.": "Regular monthly help, plus personal tax (T1) for individuals and small business owners.",
   "Ongoing records kept current each month.": "Your books kept up to date, every month.",
-  "T1 proposed, pending confirmation.": "Your personal tax return (called a T1). Proposed for now — still to be confirmed.",
+  "T1 proposed, pending confirmation.": "Your personal tax return (called a T1) — for individuals.",
+  "Your personal tax return (called a T1). Proposed for now — still to be confirmed.": "Your personal tax return (called a T1) — for individuals.",
+  "Personal Tax Preparation": "Personal Tax Preparation (T1)",
   "Accounts payable & receivable tracking": "Bills to pay & money owed to you",
   "What is owed, and what is owing to you.": "Keeping track of both, so nothing is missed. (Also called accounts payable and receivable.)",
-  "Clear reports, where applicable.": "A simple monthly summary of how things are going, where it applies.",
-  "Business tax and GST/HST support, built on organised records.": "Business tax and GST/HST (the sales tax) — for when things get a bit bigger.",
-  "T2 where applicable.": "Your business tax return (called a T2), where it applies.",
-  "Subject to confirmed scope.": "Help with GST/HST, the sales tax. What is included is agreed with you first.",
+  "Clear reports, where applicable.": "A simple monthly summary of how things are going.",
+  "A simple monthly summary of how things are going, where it applies.": "A simple monthly summary of how things are going.",
+  "Business tax and GST/HST support, built on organised records.": "Business tax (T2), trust tax (T3) and GST/HST — for when things get a bit bigger.",
+  "Business tax and GST/HST (the sales tax) — for when things get a bit bigger.": "Business tax (T2), trust tax (T3) and GST/HST — for when things get a bit bigger.",
+  "T2 where applicable.": "Your business tax return (called a T2) — for incorporated businesses.",
+  "Your business tax return (called a T2), where it applies.": "Your business tax return (called a T2) — for incorporated businesses.",
+  "Business Tax Preparation": "Business Tax Preparation (T2)",
+  "Subject to confirmed scope.": "Help with GST/HST, the sales tax — subject to confirmed scope, agreed with you first.",
+  "Help with GST/HST, the sales tax. What is included is agreed with you first.": "Help with GST/HST, the sales tax — subject to confirmed scope, agreed with you first.",
   "Books ready before tax time arrives.": "Getting your books ready before tax time.",
   "Numbers explained in plain language.": "Your numbers explained in plain words.",
   "Full-service support for businesses that need everything looked after.": "Everything looked after for you — for busier businesses that need more help.",
@@ -913,6 +915,19 @@ function normalise(s){
       it.active = !!it.active;
     });
   });
+  if (!s.taxT3Added) {
+    var hasT3 = s.blocks.some(function(b){ return b.items.some(function(it){ return /\bT3\b|trust tax/i.test(it.name); }); });
+    if (!hasT3 && s.blocks.length) {
+      var target = null, after = -1;
+      s.blocks.forEach(function(b){
+        b.items.forEach(function(it, ii){ if (!target && /business tax/i.test(it.name)) { target = b; after = ii; } });
+      });
+      if (!target) target = s.blocks.filter(function(b){ return /advanced/i.test(b.title); })[0] || s.blocks[Math.min(2, s.blocks.length - 1)];
+      target.items.splice(after + 1, 0, { id: uid(), name: "Trust Tax Preparation (T3)",
+        note: "Tax returns for trusts (called a T3).", min: 450, max: 1100, active: true });
+    }
+    s.taxT3Added = true;
+  }
   return s;
 }
 function loadState(){
@@ -957,7 +972,7 @@ function renderPublic(){
 
   var h = document.getElementById("heroHeadline");
   if (state.heroHeadline === sampleState().heroHeadline) {
-    h.innerHTML = 'Bookkeeping and tax help, made <span class="hl">simple</span>.';
+    h.innerHTML = 'Keeping your books and taxes <span class="hl">tidy with no debts</span>, one page at a time.';
   } else { h.textContent = state.heroHeadline; }
   document.getElementById("heroText").textContent = state.heroText;
 
@@ -1008,7 +1023,7 @@ function renderPriceList(){
 var GUIDE_NOTES = [
   ["“I just need to get sorted.”", "A few receipts to organise, records to tidy, or accounts to check against the bank.", "y"],
   ["“I need my tax done — or my books kept up each month.”", "Personal tax, regular monthly bookkeeping, and keeping track of bills and money owed to you.", "l"],
-  ["“My business tax or GST/HST is due.”", "Business tax returns and help with GST/HST, the sales tax.", "c"],
+  ["“My business tax, trust tax or GST/HST is due.”", "Business tax (T2), trust tax (T3) and help with GST/HST, the sales tax.", "c"],
   ["“I want it all looked after.”", "Books and tax help together, with steady support all year — for a growing, busier business.", "p"]
 ];
 function renderGuide(){
@@ -1050,7 +1065,7 @@ function renderBlocks(){
   var wrap = document.getElementById("blocks");
   var visible = state.blocks.filter(function(b){ return activeFilter === "all" || b.id === activeFilter; });
   if (!visible.length) {
-    wrap.innerHTML = '<div class="empty-note">This page is blank for now — add services in “Edit notebook” ✎</div>';
+    wrap.innerHTML = '<div class="empty-note">This page is blank for now — add services in “Edit notebook”.</div>';
     return;
   }
   wrap.innerHTML = visible.map(function(b){
@@ -1094,9 +1109,10 @@ function renderServiceOptions(){
   var sel = document.getElementById("fService");
   var current = sel.value;
   var names = ["Bookkeeping (keeping track of money in and out)",
-    "Personal tax (T1 — proposed for now, still to be confirmed)",
-    "Business tax (T2 — where it applies)",
-    "GST/HST help (what is included is agreed first)",
+    "Personal tax (T1)",
+    "Business tax (T2)",
+    "Trust tax (T3 — tax returns for trusts)",
+    "GST/HST help (subject to confirmed scope)",
     "Extra accounting help","Not sure yet — please advise"];
   sel.innerHTML = '<option value="">Pick one…</option>' + names.map(function(n){
     return '<option value="' + esc(n) + '">' + esc(n) + '</option>';
@@ -1114,8 +1130,8 @@ var FAQS = [
    "The owner, who has around 15 years of accounting experience, currently works as a Finance Controller, and already helps existing private clients while approaching retirement."],
   ["Are the prices on this page the real prices?",
    "No — every price here is a clearly labelled sample range in Canadian dollars (CAD), just to give you an idea. Your real price is agreed with you first, after a short chat about what you need."],
-  ["What do T1, T2 and GST/HST mean?",
-   "A T1 is your personal tax return — that service is proposed for now, still to be confirmed. A T2 is a business tax return, offered where it applies. GST/HST is the sales tax; what help is included is agreed with you first."],
+  ["What do T1, T2, T3 and GST/HST mean?",
+   "A T1 is your personal tax return, a T2 is a business tax return for an incorporated business, and a T3 is a tax return for a trust. All three are offered. GST/HST is the sales tax; that help is subject to confirmed scope, agreed with you first."],
   ["How do I get started?",
    "Fill in the short form below and it makes a summary of what you need. The contact details are still to be confirmed on this concept site, so nothing is sent yet — once the owner adds the real details, you can share the summary directly."]
 ];
@@ -1383,7 +1399,7 @@ document.getElementById("contactForm").addEventListener("submit", function(e){
   if (!ok) {
     var firstErr = document.querySelector(".field.err input, .field.err select, .field.err textarea");
     if (firstErr) firstErr.focus();
-    toast("A few boxes need attention ✎");
+    toast("A few boxes need attention.");
     return;
   }
   var lines = [
